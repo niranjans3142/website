@@ -1,0 +1,131 @@
+:root {
+    --accent: #933dff;
+    --accent-light: #d68adf;
+    --accent-cyan: #00fff7;
+    --text: #e0e0e0;
+    --card-bg: rgba(255, 255, 255, 0.05);
+    --transition: 0.4s ease;
+  }
+  
+  /* ====== Section Layout ====== */
+  .contact-section {
+    padding: 4rem 1rem 5rem;
+    background: linear-gradient(180deg, #021029 0%, #0a2a40 30%, #1b3a5a 100%);
+    color: var(--text);
+    text-align: center;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .contact-container {
+    max-width: 1000px;
+    width: 100%;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: var(--accent-light);
+    text-shadow: 0 0 10px rgba(147, 61, 255, 0.5);
+  }
+  
+  .contact-subtitle {
+    font-size: 1rem;
+    color: #bdbdbd;
+    margin-bottom: 3rem;
+  }
+  
+  /* ====== Service Cards Wrapper ====== */
+  .service-card-wrapper {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  /* ====== Individual Card ====== */
+  .service-card {
+    background: var(--card-bg);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    width: 230px;
+    padding: 1.8rem 1rem;
+    color: var(--text);
+    text-align: center;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.9rem;
+    transition: transform var(--transition), box-shadow var(--transition), border-color 0.3s;
+    transform: translateY(40px);
+  }
+  
+  .service-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  .service-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--accent);
+    box-shadow:
+      0 8px 30px rgba(147, 61, 255, 0.3),
+      0 0 25px rgba(147, 61, 255, 0.3);
+  }
+  
+  /* ====== Icon ====== */
+  .icon img {
+    width: 48px;
+    height: 48px;
+    filter: drop-shadow(0 0 8px rgba(255, 244, 230, 0.8))
+        brightness(1.15)
+        saturate(130%);
+
+    transition: transform 0.3s ease, filter 0.3s ease;
+  }
+  .service-card:hover .icon img {
+    transform: scale(1.15);
+    filter: drop-shadow(0 0 12px var(--accent-cyan))
+            brightness(1.2);
+  }
+  
+  .service-card h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--accent-light);
+  }
+  
+  .view-btn {
+    margin-top: auto;
+    color: var(--accent-cyan);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease, letter-spacing 0.3s ease;
+  }
+  .view-btn:hover {
+    color: var(--accent-light);
+    letter-spacing: 0.5px;
+  }
+  
+  /* ====== Responsive ====== */
+  @media (max-width: 768px) {
+    .service-card-wrapper {
+      flex-direction: column;
+      align-items: center;
+      gap: 2rem;
+    }
+  
+    .service-card {
+      width: 90%;
+      max-width: 320px;
+    }
+  
+    .icon img {
+      width: 38px;
+      height: 38px;
+    }
+  }
+  
