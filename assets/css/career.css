@@ -1,0 +1,165 @@
+/* ===============================
+   CAREER SECTION
+================================= */
+.career-section {
+    padding: 6rem 2rem;
+    text-align: center;
+    color: #e0e0e0;
+    background: transparent;
+  }
+  
+  .section-heading {
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    margin-bottom: 1.5rem;
+  }
+  
+  .career-description {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    max-width: 850px;
+    margin: 0 auto 3rem auto;
+    color: #d8d8d8;
+  }
+  
+  /* ===============================
+     WAVE HEADING ANIMATION
+  ================================= */
+  .wave-domain-heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(147, 61, 255, 0.4);
+    margin-bottom: 2rem;
+  }
+  
+  .wave-domain-heading span {
+    display: inline-block;
+    margin: 0;
+  }
+  
+  /* Wave bounce for each letter */
+  @keyframes wave {
+    0%, 100% { transform: translateY(0); }
+    20% { transform: translateY(-10px); }
+    40% { transform: translateY(8px); }
+    60% { transform: translateY(-6px); }
+    80% { transform: translateY(4px); }
+  }
+  
+  .wave-domain span {
+    animation: wave 2.5s ease-in-out infinite;
+    animation-delay: calc(0.1s * var(--i));
+    padding: 0 2px;
+  }
+  
+  .wave-domain span:nth-child(n) {
+    --i: calc(var(--i, 0) + 1);
+  }
+  
+  /* ===============================
+     DOMAIN BADGES (RIBBONS)
+  ================================= */
+  /* ===============================
+   DOMAIN BADGES (Simplified + Stable)
+================================= */
+
+.domain-badges {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1rem 0;
+  }
+  
+  /* Core badge style */
+  .ribbon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.9rem 1.3rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    color: #fff;
+    background: linear-gradient(135deg, #933dff 0%, #d68adf 100%);
+    border-radius: 6px;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    transition: transform 0.25s ease, box-shadow 0.3s ease, background 0.3s ease;
+    will-change: transform, box-shadow;
+  }
+  
+  /* Simple hover effect — no layout shift */
+  .ribbon:hover {
+    transform: translateY(-4px);
+    background: linear-gradient(135deg, #00fff7 0%, #933dff 100%);
+    box-shadow:
+      0 6px 16px rgba(147, 61, 255, 0.35),
+      0 0 20px rgba(147, 61, 255, 0.4);
+  }
+  
+  /* Gentle pulse animation (no reflow) */
+  @keyframes ribbonPulse {
+    0%, 100% {
+      filter: brightness(1);
+    }
+    50% {
+      filter: brightness(1.2);
+    }
+  }
+  
+  /* Apply subtle pulse to all ribbons */
+  .ribbon {
+    animation: ribbonPulse 4s ease-in-out infinite;
+  }
+  
+  /* Optional stagger for variation (small delay offsets) */
+  .ribbon:nth-child(1) { animation-delay: 0s; }
+  .ribbon:nth-child(2) { animation-delay: 0.2s; }
+  .ribbon:nth-child(3) { animation-delay: 0.4s; }
+  .ribbon:nth-child(4) { animation-delay: 0.6s; }
+  .ribbon:nth-child(5) { animation-delay: 0.8s; }
+  .ribbon:nth-child(6) { animation-delay: 1s; }
+  .ribbon:nth-child(7) { animation-delay: 1.2s; }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .ribbon {
+      font-size: 0.85rem;
+      padding: 0.8rem 1.1rem;
+    }
+  }
+  
+  /* ===============================
+     SCROLL ENTRANCE
+  ================================= */
+  .slide-up {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: slideUp 1s forwards;
+  }
+  
+  @keyframes slideUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .career-description {
+      font-size: 0.95rem;
+    }
+  
+    .ribbon {
+      font-size: 0.8rem;
+      padding: 0.8rem 1rem;
+    }
+  }
+  

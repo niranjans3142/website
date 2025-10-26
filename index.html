@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary Meta Tags -->
+  <title>Niranjan Singh | Senior Frontend Developer Portfolio</title>
+  <meta name="title" content="Niranjan Singh | Senior Frontend Developer Portfolio">
+  <meta name="description"
+    content="Portfolio of Niranjan Singh — Expert in JavaScript, React, Next.js, performance optimization, SEO, and scalable front-end solutions.">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://niranjansingh.space/">
+  <meta property="og:title" content="Niranjan Singh | Senior Frontend Developer Portfolio">
+  <meta property="og:description"
+    content="Creating blazing-fast web apps with React, Next.js, and modern web technologies.">
+  <meta property="og:image" content="https://niranjansingh.space/assets/images/album7.jpeg">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://niranjansingh.space/">
+  <meta name="twitter:title" content="Niranjan Singh | Senior Frontend Developer Portfolio">
+  <meta name="twitter:description"
+    content="Crafting scalable, fast user experiences with React and frontend best practices.">
+  <meta name="twitter:image" content="https://niranjansingh.space/assets/images/album7.jpeg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/favicon-16x16.png">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/navigation.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/aboutme.css" />
+  <link rel="stylesheet" href="assets/css/career.css" />
+  <link rel="stylesheet" href="assets/css/projects.css" />
+</head>
+
+<body>
+  <!-- ===== NAVIGATION ===== -->
+  <header>
+    <nav id="navigation" class="top-nav">
+      <a href="/" class="logo" aria-label="Niranjan Singh Home">Niranjan Singh</a>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#work-experience">Journey</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+    </nav>
+
+  </header>
+
+  <!-- ===== MAIN CONTENT PLACEHOLDER ===== -->
+  <main>
+    <section id="about" class="about-section">
+      <div class="about-container">
+
+        <!-- Left: Identity Card -->
+        <div class="about-identity">
+          <div class="card-wrapper-cyber" onclick="openModal()">
+            <div class="card-cyber">
+              <div class="card-header-cyber">
+                <img class="logo-image-cyber svg-glow" src="assets/images/football.svg" alt="football icon" />
+                <h1 class="card-heading-cyber">Niranjan<br />Singh</h1>
+              </div>
+              <div class="card-top-shape"></div>
+            </div>
+          </div>
+          <p class="about-role fade-in">
+            <span class="highlight-text">Senior Frontend Engineer</span> crafting <br />
+            scalable, performant, and human-centered web apps.
+          </p>
+          <button class="resume-download" onclick="downloadResume()">📄 Download Resume</button>
+        </div>
+
+        <!-- Right: Description + Certificates -->
+        <div class="about-content">
+          <p class="about-description">
+            With <strong>8+ years</strong> of experience, I transform ideas into smooth,
+            high-performance applications using <strong>React.js</strong>, <strong>Next.js</strong>,
+            and <strong>React Native</strong>. I specialize in creating digital experiences
+            that are fast, accessible, and emotionally resonant.
+          </p>
+
+          <div class="about-actions">
+            <button class="view-collage-btn" onclick="openModal()">View Photo Collage</button>
+            <button class="view-certificates-btn" onclick="collageModalCertificate()">View Certificates</button>
+          </div>
+
+          <div class="fast-contact">
+            <a href="mailto:niranjans3142@gmail.com" target="_blank"><img src="assets/images/envelope-solid.svg"
+                alt="email" /></a>
+            <a href="https://www.linkedin.com/in/niranjan-singh-436506b7/" target="_blank"><img
+                src="assets/images/linkedin-brands.svg" alt="LinkedIn" /></a>
+            <a href="https://github.com/niranjans3142/" target="_blank"><img src="assets/images/github-brands.svg"
+                alt="GitHub" /></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Collage Modal -->
+      <div id="collageModal" class="modal hide">
+        <div class="modal-content">
+          <span class="close-btn" onclick="closeModal()">×</span>
+          <h2>📸 Life in Frames</h2>
+          <div class="collage">
+            <img src="assets/images/album7.png" alt="Tech hub selfie" class="zoom-on-hover" />
+            <img src="assets/images/album2.jpeg" alt="Mountain hue" class="zoom-on-hover" />
+            <img src="assets/images/album3.jpeg" alt="Valley portrait" class="zoom-on-hover" />
+            <img src="assets/images/album4.jpeg" alt="River valley" class="zoom-on-hover" />
+            <img src="assets/images/album1.png" alt="After football match" class="zoom-on-hover" />
+            <img src="assets/images/album5.jpeg" alt="Night moon" class="zoom-on-hover" />
+            <img src="assets/images/album6.jpeg" alt="Cat with sunset" class="zoom-on-hover" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Certificate Modal -->
+      <div id="collageModalCertificate" class="modal hide">
+        <div class="modal-content">
+          <span class="close-btn" onclick="closeModalCertificate()">×</span>
+          <h2>🎓 Certificates & Recognition</h2>
+          <div class="carousel-wrapper">
+            <div class="carousel-slide active">
+              <img src="assets/images/kudos.jpeg" alt="Certificate 1" />
+            </div>
+            <div class="carousel-slide">
+              <img src="assets/images/kudas2.png" alt="Certificate 2" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="career" class="career-section slide-up">
+      <div class="container">
+        <h2 class="section-heading text-glow">Career</h2>
+        <p class="career-description">
+          I’m a Senior Frontend Engineer with <strong>8+ years</strong> of experience crafting 
+          high-performance web experiences across OTT, logistics, and automotive domains. 
+          I drive impact through <strong>SSR</strong>, <strong>WCAG compliance</strong>, and 
+          <strong>SEO optimization</strong>, ensuring fast, accessible, and scalable solutions. 
+          Let’s build something extraordinary together.
+        </p>
+    
+        <div class="domains">
+          <h3 class="wave-domain-heading">
+            <span>DOMAINS I </span>
+            <span class="wave-domain" aria-label="domains I have worked on">
+              <span>h</span><span>a</span><span>v</span><span>e</span>
+              <span>w</span><span>o</span><span>r</span><span>k</span><span>e</span><span>d</span>&nbsp;&nbsp;
+              <span>o</span><span>n</span>
+            </span>
+          </h3>
+    
+          <div class="domain-badges">
+            <div class="ribbon">OTT</div>
+            <div class="ribbon">Logistics</div>
+            <div class="ribbon">Automotive</div>
+            <div class="ribbon">Video Streaming</div>
+            <div class="ribbon">Design & Tech</div>
+            <div class="ribbon">Finance</div>
+            <div class="ribbon">Services</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="projects" class="projects-section">
+      <div class="container">
+        <div class="projects-header">
+          <div class="controls">
+            <button id="prev" class="nav-btn" aria-label="Previous Project">‹</button>
+            <button id="next" class="nav-btn" aria-label="Next Project">›</button>
+          </div>
+        </div>
+    
+        <div class="slider">
+          <div class="track" id="track">
+            <article class="project-card active">
+              <img src="assets/images/viucover.jpg" alt="Viu company logo" class="project-bg" />
+              <div class="project-content">
+                <h3>Viu (PCCW Media)</h3>
+                <p>Scaled OTT platform for 5M+ users using ReactJS SSR micro-frontends. Boosted ad revenue by 15M HKD via AVOD stream tracking and improved TTI by 20%.</p>
+              </div>
+            </article>
+    
+            <article class="project-card">
+              <img src="assets/images/elixiatech.jpeg" alt="Elixia Tech Solutions logo" class="project-bg" />
+              <div class="project-content">
+                <h3>Elixia Tech Solutions</h3>
+                <p>Built logistics SaaS platforms for Flipkart and others. Architected micro-frontends and led CI/CD setup cutting deployment time to 15 mins.</p>
+              </div>
+            </article>
+    
+            <article class="project-card">
+              <img src="assets/images/yourmechanic.jpeg" alt="Your Mechanic logo" class="project-bg" />
+              <div class="project-content">
+                <h3>Your Mechanic</h3>
+                <p>Enhanced ReactJS micro-frontends improving conversion rates by 15%. Implemented Hotjar & marketing integrations.</p>
+              </div>
+            </article>
+    
+            <article class="project-card">
+              <img src="assets/images/eventeracover.jpeg" alt="Eventera company logo" class="project-bg" />
+              <div class="project-content">
+                <h3>Eventera</h3>
+                <p>Developed a live event streaming dashboard with JW Player and admin enrollment features.</p>
+              </div>
+            </article>
+    
+            <article class="project-card">
+              <img src="assets/images/urbancover.png" alt="Urban Circus company logo" class="project-bg" />
+              <div class="project-content">
+                <h3>Urban Circus</h3>
+                <p>Built Puppeteer/Jest test suites to validate Google Maps visualizations and spatial data.</p>
+              </div>
+            </article>
+    
+            <article class="project-card">
+              <img src="assets/images/persistentcover.jpeg" alt="Persistent company logo" class="project-bg" />
+              <div class="project-content">
+                <h3>Persistent Systems</h3>
+                <p>Developed Java Swing/Vue.js dashboards for ThermoFisher. Automated testing via Cucumber BDD, eliminating manual effort.</p>
+              </div>
+            </article>
+    
+            <article class="project-card">
+              <img src="assets/images/symphontfintechcover.jpeg" alt="Symphony Fintech logo" class="project-bg" />
+              <div class="project-content">
+                <h3>Symphony Fintech</h3>
+                <p>Built responsive Angular-based trading UIs (XTS-WEB, HFT-VITTA) with real-time NSE/BSE integration.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+    
+        <div class="dots" id="dots"></div>
+      </div>
+    </section>
+    
+    
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p class="text-center" style="padding: 2rem 0; font-size: 0.9rem; color: #aaa;">
+      © <span id="year"></span> Niranjan Singh Resume.
+    </p>
+  </footer>
+
+  <!-- ===== SCRIPTS ===== -->
+  <script src="index.js" defer></script>
+  <script>
+    // Add current year automatically
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>
