@@ -1,24 +1,26 @@
+
 /* ===============================
    CAREER SECTION
 ================================= */
 .career-section {
-    padding: 6rem 2rem;
     text-align: center;
     color: #e0e0e0;
     background: transparent;
   }
   
   .section-heading {
-    font-size: clamp(2rem, 5vw, 3rem);
+    font-size: 2rem;
     font-weight: 700;
-    letter-spacing: 1.2px;
-    margin-bottom: 1.5rem;
+    margin-bottom: 2.5rem;
+    color: var(--accent-light);
+    text-shadow: 0 0 10px rgba(147, 61, 255, 0.5);
+    text-align: center;
   }
   
   .career-description {
     font-size: 1.05rem;
     line-height: 1.8;
-    max-width: 850px;
+    max-width: 1200px;
     margin: 0 auto 3rem auto;
     color: #d8d8d8;
     text-align: left;
@@ -31,7 +33,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-size: 1.2rem;
     font-weight: 600;
     letter-spacing: 0.08em;
     color: #ffffff;

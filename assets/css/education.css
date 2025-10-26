@@ -6,7 +6,6 @@
   }
   
   .education-section {
-    padding: 4rem 1rem;
     color: var(--text-light);
     background: linear-gradient(180deg, #021029 0%, #0a2a40 40%, #1b3a5a 100%);
     display: flex;
@@ -22,9 +21,10 @@
   .section-title {
     font-size: 2rem;
     font-weight: 700;
-    margin-bottom: 2rem;
+    margin-bottom: 2.5rem;
     color: var(--text-light);
     text-shadow: 0 0 10px rgba(147, 61, 255, 0.5);
+    text-align: center;
   }
   
   /* ===== Cards Layout ===== */

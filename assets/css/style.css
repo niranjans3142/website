@@ -107,12 +107,12 @@ a:hover {
 
 @media (max-width: 767px) {
   body {
-    padding: 70px 5% 0 5%;
+    padding: 70px 0.5rem 0px 0.5rem;
   }
 
   .container {
     width: 100%;
-    padding-inline: 1rem;
+    padding-inline: 0rem;
   }
 }
 
@@ -122,7 +122,7 @@ a:hover {
   }
 
   body {
-    padding: 60px 1.5rem 0 1.5rem;
+    padding: 60px 0.5rem 0px 0.5rem;
   }
 }
 
@@ -133,4 +133,13 @@ a:hover {
   min-width: 100%;
   max-width: 100%;
   width: 100%;
+}
+
+.section{
+  padding: 6rem 2rem;
+}
+@media (max-width: 768px) {
+  .section{
+    padding: 4rem 0rem;
+  }
 }
