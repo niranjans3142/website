@@ -40,8 +40,9 @@
   <link rel="stylesheet" href="assets/css/career.css" />
   <link rel="stylesheet" href="assets/css/projects.css" />
   <link rel="stylesheet" href="assets/css/education.css" />
-  <link rel="stylesheet" href="assets/css/contact.css" />
+  <link rel="stylesheet" href="assets/css/experience.css" />
   <link rel="stylesheet" href="assets/css/skill.css" />
+  <link rel="stylesheet" href="assets/css/contact.css" />
 </head>
 
 <body>
@@ -67,6 +68,7 @@
   <!-- ===== MAIN CONTENT PLACEHOLDER ===== -->
   <main>
     <section id="about" class="about-section">
+      <div class="container">
       <div class="about-container">
 
         <!-- Left: Identity Card -->
@@ -144,8 +146,8 @@
           </div>
         </div>
       </div>
+    </div>
     </section>
-
 
     <section id="career" class="career-section slide-up">
       <div class="container">
@@ -180,7 +182,6 @@
         </div>
       </div>
     </section>
-
 
     <section id="projects" class="projects-section">
       <div class="container">
@@ -255,9 +256,8 @@
       </div>
     </section>
     
-    
     <section id="education" class="education-section">
-      <div class="education-container">
+      <div class="container">
         <h2 class="section-title">Education</h2>
     
         <div class="education-cards">
@@ -280,40 +280,68 @@
       </div>
     </section>
     
+    <section id="work-experience" class="work-section fade-in">
+      <div class="container">
+        <h2 class="section-title">Work Experience</h2>
+    
+        <ul class="experience-list">
+          <li>Focused on performance optimization, improving frontend speed, SEO, and web vitals.</li>
+          <li>Collaborated with designers and business teams to enhance UI/UX and develop new features.</li>
+          <li>Mentored team members and contributed to hiring processes.</li>
+          <li>Managed cross-functional timelines, resolved issues, and integrated services.</li>
+          <li>Ensured software reliability through testing and debugging.</li>
+        </ul>
+    
+        <p class="experience-summary">
+          Explore my professional journey.
+        </p>
 
-
+        <div class="container-wrapper">
+          <div class="wheel-wrapper">
+            <canvas id="wheel" width="500" height="500"></canvas>
+          </div>
+      
+          <div id="details" class="details-card">
+            <!-- JS fills this dynamically -->
+          </div>
+        </div>
+      </div>
+    
+      
+    </section>
+    
     <section id="skills" class="skills-section">
       <div class="container">
         <h2 class="section-title">Skills</h2>
     
         <!-- Skill Grid -->
         <div class="skills-grid">
-          <div class="skill-card">
+          <div class="skill-card grid-item-1">
             <span class="skill-label">React.js</span>
             <img src="assets/images/react-svg.svg" alt="React Logo" class="skill-image" />
           </div>
     
-          <div class="skill-card">
+          <div class="skill-card grid-item-2">
             <span class="skill-label">Next.js</span>
             <img src="assets/images/nextjs-svg.svg" alt="Next.js Logo" class="skill-image" />
           </div>
     
-          <div class="skill-card">
+          <div class="skill-card grid-item-3">
             <span class="skill-label">JavaScript</span>
             <img src="assets/images/javascript-svg.svg" alt="JavaScript Logo" class="skill-image" />
           </div>
     
-          <div class="skill-card">
+          <div class="skill-card grid-item-4">
             <span class="skill-label">HTML / CSS</span>
             <img src="assets/images/html-svg.svg" alt="HTML CSS Logo" class="skill-image" />
           </div>
     
-          <div class="skill-card">
+          <div class="skill-card grid-item-5">
             <span class="skill-label">Git</span>
             <img src="assets/images/git-svg.svg" alt="Git Logo" class="skill-image" />
           </div>
     
-          <div class="skill-card">
+          <div class="skill-card grid-item-6">
             <span class="skill-label">AWS</span>
             <img src="assets/images/aws-svg.svg" alt="AWS Logo" class="skill-image" />
           </div>
@@ -354,10 +382,8 @@
       </div>
     </section>
     
-
-
     <section id="contact" class="contact-section">
-      <div class="contact-container">
+      <div class="container">
         <h2 class="section-title">Get In Touch</h2>
         <p class="contact-subtitle">
           Let’s connect for collaboration, projects, or just a quick chat!
@@ -407,9 +433,11 @@
 
   <!-- ===== FOOTER ===== -->
   <footer>
-    <p class="text-center" style="padding: 2rem 0; font-size: 0.9rem; color: #aaa;">
-      © <span id="year"></span> Niranjan Singh Resume.
-    </p>
+    <div class="container">
+      <p class="text-center width-100">
+        © <span id="year"></span> Niranjan Singh Resume.
+      </p>
+    </div>
   </footer>
 
   <!-- ===== SCRIPTS ===== -->
